@@ -1,0 +1,123 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+} 
+body{
+    background-color:#DBDBDB; 
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+    background-color: black;
+    border-radius: 20px;
+    padding: 15px;
+    overflow: hidden;
+}
+.header{
+    padding: 10px 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.header img:hover{ 
+   filter:contrast(0.3);
+}
+.nav{
+    display:flex;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 1px 1px 6px #84F70B;
+}
+.nav a{
+    text-decoration: none;
+    color:#DBDBDB;
+    padding: 20px;
+}
+.nav a:not(.activo):hover{
+    background-color:#84F70B;
+    color:black;
+}
+.nav a.activo{
+    background-color: #444444;
+    border-top:4px solid #84F70B;
+}
+.gallery{
+    color: #DBDBDB;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px;
+    text-align: justify;
+    margin-top: 40px;
+}
+.target{
+    flex-basis: 32%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.target:hover{
+    border-radius: 5px;
+    box-shadow: 1px 1px 6px gainsboro;
+}
+.footer{
+    margin:20px 0px;
+    display:flex; 
+    flex-direction: column; 
+}
+.footer .imagenesPie{
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;
+    flex-wrap: wrap;
+}
+.footer .imagenesPie img{
+    width: 100px;
+    height: 100px;
+}
+.footer .imagenesPie img:hover{
+    filter:brightness(0.2);
+}
+.footer .enlacesPie{
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px;
+    color:white;
+}
+.footer .enlacesPie span > a{
+    color: #84F70B;
+    text-decoration: none;
+}
+.footer .enlacesPie span > a:hover{
+    text-decoration:underline dashed #84F70B;
+}
+
+/*Puntos de ruptura:
+
+    Escritorio más de 900px 
+        Galería 3 columnas ancho 32%
+
+    Tablet hasta 900px 
+        Container ancho 85%
+        Galería 2 columnas ancho 48%
+        
+    Móvil/Tablet hasta 768px
+        Header en columna centrado
+        Container ancho 90%
+        Galería 2 columnas ancho 48%
+        Imágenes del Pie 80x80
+        Enlaces del pie centrados
+
+    Móvil hasta 600px 
+        Container 95%
+        Menú navegación en columna, centrado ocupando ell 100%
+        Galería 1 columna ancho 100%
+        Imágenes del Pie 70x70
+*/
